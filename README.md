@@ -1,9 +1,7 @@
 # Golden Spiral Synthesizer
 
-**A living, self-tuning audio generator** that maps the golden ratio (φ) into real-time sound.  
+**A self-tuning audio generator** that maps the golden ratio (φ) into real-time sound.  
 The synthesizer continuously unfolds a golden spiral in the frequency domain, measures its own harmonic alignment, and adapts its parameters on the fly to stay in resonance with φ.
-
-> *“Each number has a maximally harmonious song…”*
 
 ## ✨ Features
 
@@ -77,7 +75,7 @@ params = {
 
 ## Philosophy & Future Directions
 
-This project explores the idea of **mathematical spaces with real ontology** — turning abstract number theory and geometry into audible, self-organizing experiences.
+This project explores the idea of **exploring mathematical spaces in creative ways** — turning abstract number theory and geometry into audible, self-organizing experiences.
 
 Planned / possible extensions:
 - Stereo spatialization using the golden angle
